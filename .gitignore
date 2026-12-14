@@ -1,0 +1,10 @@
+
+.env
+venv/
+.venv/
+__pycache__/
+logs/
+checkpoints/
+ivy-cache/
+metrics_state/
+config/airflow.cfg
